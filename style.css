@@ -1,0 +1,119 @@
+/* ===== Modern CSS Profile Card ===== */
+
+/* CSS Variables for easy theme customization */
+:root {
+  --bg-color: #f5f7fa;
+  --card-bg: #ffffff;
+  --primary: #0077ff;
+  --text-color: #333;
+  --shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  --radius: 16px;
+  --transition: 0.3s ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: linear-gradient(135deg, #e0f7ff, #f9e0ff);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 1rem;
+}
+
+/* Card Container */
+.card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  width: 100%;
+  max-width: 340px;
+  text-align: center;
+  padding: 2rem;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+header h1 {
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+#identity {
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* About Section */
+.about-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+  color: #444;
+}
+
+/* Image Section */
+.image img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 1rem 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+/* Footer / Links */
+footer {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+footer a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition);
+}
+
+footer a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 400px) {
+  .card {
+    padding: 1.5rem;
+  }
+
+  header h1 {
+    font-size: 1.3rem;
+  }
+
+  .image img {
+    width: 120px;
+    height: 120px;
+  }
+}
